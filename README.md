@@ -458,7 +458,7 @@ Assistant Professor of Information Systems
 - Associate Editor, European Journal of Information Systems, 2026-current
 - Senior Editor, Journal of the Midwest Association for Information Systems, 2017-2026
 - Editorial Board Member, AIS Transactions on Human-Computer Interaction, 2008-2026
-- Associate Editor, Information Systems Journal, 2016-2019
+- Associate Editor, Information Systems Journal, 2016-2019; 2027-current
 - Editorial Board Member, Journal of Information Technology, 2010 - 2018
 - Associate Editor, Communications of the Association for Information Systems, 2011-2018
 - Guest Editor, DataBase for the Advances of Info. Sys. (with T. Hess and G. Lee) SI on HCI, 2008
