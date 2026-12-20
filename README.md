@@ -48,6 +48,7 @@ Assistant Professor of Information Systems
 2002 - 2005  
 
 ### HONORS, AWARDS, AND DISTINCTIONS
+- ACM Senior Member - 2026
 - AIS Special Interest Group on Digital Sourcing, Platforms, and Ecosystems, Best Paper Runner-Up - 2026
 - University of Nebraska Omaha, College of IS&T, Outstanding Research and Creativity Award - 2026
 - AIS Distinguished Member - Cum Laude - 2025
