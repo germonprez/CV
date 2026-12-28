@@ -195,7 +195,6 @@ Assistant Professor of Information Systems
 
 - Germonprez, M. and Mathiassen, L. (2004). The Role of Conventional Research Methods in Information Systems Action Research, in **Information Systems Research: Relevant Theory and Informed Practice**, Kaplan, B., Truex, D. P., Wastell, D., Wood-Harper, A. T., and DeGross, J. I. (eds.), Kluwer Academic Publishers, Boston, MA, pp. 335-349, https://doi.org/10.1007/1-4020-8095-6_19
 
-
 ### CONFERENCES AND WORKSHOPS
 - Germonprez, M. Foster, D., Walli, S., and Khazanchi, D. (2026). The Firm/Open Source Software Foundation Relationship: Ecosystem-Level Governance and Portfolio Management, *Pre-ICIS SIG IT Project Management Workshop*, Lisbon, Portugal. 
 
